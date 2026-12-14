@@ -1,0 +1,10 @@
+# Build output
+/build/
+
+# Third-party Microsoft Detours (downloaded automatically by build.bat)
+/external/
+
+# IDE / editor files
+.vs/
+*.user
+*.suo
